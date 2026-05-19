@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jyotsana & Abhinav 💞</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{
+  --ink:#2a1a1a;--ink-soft:#5a3a3a;--muted:#9a7a7a;
+  --rose:#e8a0b4;--rose-deep:#c0607e;--rose-pale:#fce8ef;
+  --peach:#fdf3ec;--cream:#fdfaf7;--warm:#f9f3ef;
+  --border:#f0d8e2;
+}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+
+/* PETALS */
+.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.p{position:absolute;top:-30px;border-radius:60% 40% 60% 40%/50% 60% 40% 50%;opacity:0;animation:drift linear infinite}
+@keyframes drift{0%{transform:translateY(0) rotate(0deg) translateX(0);opacity:0}5%{opacity:.6}95%{opacity:.3}100%{transform:translateY(105vh) rotate(540deg) translateX(40px);opacity:0}}
+.p:nth-child(1){left:3%;width:9px;height:13px;background:#f9c4d3;animation-duration:8s;animation-delay:0s}
+.p:nth-child(2){left:12%;width:7px;height:10px;background:#f5d0de;animation-duration:11s;animation-delay:1.5s}
+.p:nth-child(3){left:22%;width:11px;height:15px;background:#fce0ea;animation-duration:7s;animation-delay:3s}
+.p:nth-child(4){left:33%;width:8px;height:12px;background:#f9c4d3;animation-duration:13s;animation-delay:0.5s}
+.p:nth-child(5){left:44%;width:13px;height:18px;background:#fae8f0;animation-duration:9s;animation-delay:4s}
+.p:nth-child(6){left:56%;width:7px;height:11px;background:#f5d0de;animation-duration:10s;animation-delay:2s}
+.p:nth-child(7){left:67%;width:10px;height:14px;background:#f9c4d3;animation-duration:8s;animation-delay:5s}
+.p:nth-child(8){left:75%;width:8px;height:12px;background:#fce0ea;animation-duration:12s;animation-delay:1s}
+.p:nth-child(9){left:84%;width:12px;height:16px;background:#f5d0de;animation-duration:9s;animation-delay:3.5s}
+.p:nth-child(10){left:93%;width:7px;height:10px;background:#f9c4d3;animation-duration:11s;animation-delay:2.5s}
+.p:nth-child(11){left:8%;width:9px;height:13px;background:#fce0ea;animation-duration:14s;animation-delay:6s}
+.p:nth-child(12){left:50%;width:6px;height:9px;background:#f9c4d3;animation-duration:10s;animation-delay:7s}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;text-align:center;padding:2rem 1.5rem;background:linear-gradient(170deg,#fff8fb 0%,#fdfaf7 45%,#fff6f0 100%);overflow:hidden}
+.hero::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(232,160,180,.15) 0%,transparent 70%);top:-100px;right:-150px;pointer-events:none}
+.hero::after{content:'';position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(249,200,180,.12) 0%,transparent 70%);bottom:-80px;left:-80px;pointer-events:none}
+.hero-eyebrow{font-family:'Caveat',cursive;font-size:1.25rem;color:var(--rose-deep);letter-spacing:.04em;margin-bottom:1.5rem;animation:riseIn .9s ease both}
+.hero-names{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(3.5rem,12vw,8rem);line-height:1;color:var(--ink);animation:riseIn .9s ease .2s both}
+.hero-names .amp{font-style:italic;font-weight:300;color:var(--rose-deep);font-size:.6em;display:block;margin:.15em 0}
+.hero-tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1rem,3vw,1.45rem);color:var(--ink-soft);margin-top:1.8rem;max-width:520px;line-height:1.6;animation:riseIn .9s ease .4s both}
+.hero-line{display:flex;align-items:center;gap:1rem;margin:2rem 0 1.5rem;animation:riseIn .9s ease .6s both}
+.hero-line::before,.hero-line::after{content:'';flex:1;max-width:80px;height:.5px;background:var(--rose)}
+.heart-pulse{font-size:1.6rem;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}20%{transform:scale(1.3)}40%{transform:scale(1.05)}60%{transform:scale(1.2)}}
+.hero-since{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);animation:riseIn .9s ease .8s both}
+.scroll-down{position:absolute;bottom:2rem;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);animation:riseIn .9s ease 1.2s both,bobbing 2s ease-in-out 2s infinite}
+.scroll-down::after{content:'↓';font-size:1rem}
+@keyframes riseIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bobbing{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+/* LAYOUT */
+.wide-section{width:100%;padding:7rem 1.5rem;position:relative;z-index:1}
+.inner{max-width:900px;margin:0 auto}
+.label{font-family:'Caveat',cursive;font-size:1.05rem;color:var(--rose-deep);letter-spacing:.08em;margin-bottom:.4rem}
+.section-title{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(2rem,5vw,3.2rem);margin-bottom:2.5rem;line-height:1.2}
+.section-title em{font-style:italic;color:var(--rose-deep)}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+
+/* BACKGROUNDS */
+.bg-pink{background:linear-gradient(180deg,#fff8fb 0%,#fdfaf7 100%)}
+.bg-warm{background:var(--warm)}
+.bg-peach{background:var(--peach)}
+
+/* LETTER */
+.letter-wrap{background:#fff;border-radius:28px;padding:3.5rem 4rem;border:1px solid var(--border);box-shadow:0 12px 60px rgba(192,96,126,.06);position:relative}
+.letter-wrap::before{content:'\201C';font-family:'Cormorant Garamond',serif;font-size:10rem;line-height:1;color:#fce8ef;position:absolute;top:-2rem;left:2rem;pointer-events:none}
+.letter-wrap p{font-size:1.05rem;line-height:2;color:var(--ink-soft);margin-bottom:1.3rem;position:relative;z-index:1}
+.letter-wrap p:last-of-type{margin-bottom:0}
+.hl{background:linear-gradient(120deg,#fce8ef 0%,#fce8ef 100%);background-repeat:no-repeat;background-size:100% .45em;background-position:0 90%;padding:0 2px}
+.letter-sign{display:block;font-family:'Caveat',cursive;font-size:1.8rem;color:var(--rose-deep);margin-top:2.5rem}
+
+/* TIMELINE */
+.tl{position:relative;padding:1rem 0}
+.tl::before{content:'';position:absolute;left:50%;transform:translateX(-50%);width:1px;top:0;bottom:0;background:linear-gradient(to bottom,transparent,var(--rose) 8%,var(--rose) 92%,transparent)}
+.tl-item{display:grid;grid-template-columns:1fr 28px 1fr;gap:0 1.8rem;margin-bottom:3.5rem;align-items:start}
+.tl-left{text-align:right}.tl-right{text-align:left}
+.tl-item:nth-child(even) .tl-left{order:3;text-align:left}
+.tl-item:nth-child(even) .tl-center{order:2}
+.tl-item:nth-child(even) .tl-right{order:1;text-align:right}
+.tl-dot-wrap{display:flex;justify-content:center;padding-top:6px}
+.tl-dot{width:14px;height:14px;border-radius:50%;background:var(--rose-deep);border:3px solid #fff;box-shadow:0 0 0 2px var(--rose);flex-shrink:0}
+.tl-card{background:#fff;border-radius:18px;padding:1.4rem 1.6rem;border:1px solid var(--border);box-shadow:0 4px 24px rgba(192,96,126,.05)}
+.tl-date{font-family:'Caveat',cursive;font-size:1rem;color:var(--rose-deep);margin-bottom:.3rem}
+.tl-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;margin-bottom:.5rem}
+.tl-text{font-size:.87rem;line-height:1.75;color:var(--ink-soft)}
+
+/* MOMENTS */
+.m-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.m-card{background:#fff;border-radius:22px;padding:1.8rem;border:1px solid var(--border);box-shadow:0 4px 24px rgba(192,96,126,.05);transition:transform .3s ease,box-shadow .3s ease}
+.m-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(192,96,126,.1)}
+.m-icon{font-size:1.8rem;margin-bottom:.9rem;display:block}
+.m-title{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;margin-bottom:.5rem}
+.m-body{font-size:.87rem;line-height:1.75;color:var(--ink-soft)}
+.m-quote{margin-top:.9rem;padding:.7rem 1rem;background:var(--rose-pale);border-left:3px solid var(--rose-deep);border-radius:0 10px 10px 0;font-family:'Caveat',cursive;font-size:1.05rem;color:var(--rose-deep);line-height:1.5}
+
+/* DEEP */
+.deep-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.deep-card{background:#fff;border-radius:22px;padding:2rem;border:1px solid var(--border);box-shadow:0 4px 24px rgba(192,96,126,.05)}
+.deep-card.full{grid-column:1/-1}
+.deep-card .eyebrow{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:.7rem}
+.deep-card blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;line-height:1.7;color:var(--ink);margin-bottom:.7rem}
+.deep-card .attr{font-size:.82rem;color:var(--muted)}
+
+/* JOKES */
+.jokes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem}
+.joke{background:linear-gradient(135deg,#fff5f9,#fff4ee);border-radius:18px;padding:1.4rem;border:1px solid var(--border);transition:transform .3s ease}
+.joke:hover{transform:scale(1.02)}
+.joke-tag{font-size:.65rem;font-weight:500;text-transform:uppercase;letter-spacing:.14em;color:var(--rose-deep);margin-bottom:.5rem}
+.joke-text{font-family:'Caveat',cursive;font-size:1.1rem;line-height:1.5;color:var(--ink)}
+
+/* FOOTER */
+.footer{background:linear-gradient(170deg,#fff5f9,#fff6f0);padding:7rem 1.5rem;text-align:center;position:relative;z-index:1}
+.footer-heart{font-size:3.5rem;animation:pulse 1.8s ease-in-out infinite;display:block;margin-bottom:1.5rem}
+.footer-title{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(2rem,6vw,4rem);margin-bottom:1.2rem}
+.footer-sub{font-family:'Caveat',cursive;font-size:1.35rem;color:var(--ink-soft);max-width:520px;margin:0 auto 3rem;line-height:1.7}
+.footer-names{display:inline-flex;align-items:center;gap:1.5rem;font-family:'Cormorant Garamond',serif;font-size:1.3rem}
+.name-pill{background:#fff;border:1px solid var(--rose);border-radius:100px;padding:.5rem 1.6rem;color:var(--rose-deep)}
+.footer-note{margin-top:3.5rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* RESPONSIVE */
+@media(max-width:700px){
+  .letter-wrap{padding:2rem 1.4rem}
+  .letter-wrap::before{font-size:5rem;top:-1rem}
+  .tl::before{left:14px}
+  .tl-item{grid-template-columns:14px 1fr;gap:0 1rem}
+  .tl-left{display:none!important}
+  .tl-item:nth-child(even) .tl-center{order:1}
+  .tl-item:nth-child(even) .tl-right{order:2;text-align:left}
+  .tl-dot-wrap{justify-content:flex-start}
+  .deep-grid{grid-template-columns:1fr}
+  .deep-card.full{grid-column:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="petals">
+  <div class="p"></div><div class="p"></div><div class="p"></div>
+  <div class="p"></div><div class="p"></div><div class="p"></div>
+  <div class="p"></div><div class="p"></div><div class="p"></div>
+  <div class="p"></div><div class="p"></div><div class="p"></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-eyebrow">this one's for you 🎀</p>
+  <h1 class="hero-names">
+    Jyotsana<span class="amp">&amp;</span>Abhinav
+  </h1>
+  <p class="hero-tagline">Two people who both dreamed of talking to each other — and then finally did.</p>
+  <div class="hero-line"><span class="heart-pulse">💕</span></div>
+  <p class="hero-since">February 13, 2026 — and counting</p>
+  <div class="scroll-down">scroll</div>
+</section>
+
+<!-- LETTER -->
+<div class="wide-section bg-pink">
+<div class="inner">
+  <p class="label reveal">a letter</p>
+  <h2 class="section-title reveal d1">Dear <em>Abhinav,</em></h2>
+  <div class="letter-wrap reveal d2">
+    <p>I made this because I wanted you to see us — not just through memory, but through the actual words we've said to each other. Because sometimes I think we don't fully realise what we have until we see it all laid out in front of us.</p>
+    <p>You dreamed about me before we really started talking. You woke up at 6am to check your phone for a notification that wasn't there yet — and then it came true anyway. <span class="hl">You told me that talking to me had always been a dream. I told you it was mine too.</span> I meant it.</p>
+    <p>The moment I saw you in that group chat, I knew she was the one — your words, not mine. You said your heartbeat increases while talking to me. You said you'd never felt this way about another girl. You said it would only ever be with me and just me. I read those messages and I still feel them somewhere in my chest.</p>
+    <p>You are the person who cried — actual tears — when I told you about my parents. You didn't try to fix it or explain it away. You just said: <span class="hl">"I'm literally crying. How can they do this to you."</span> And then you wiped your tears and promised me that because of you, I'd only ever have happy tears from here on. I believe you.</p>
+    <p>You live alone in the city. You manage everything — your job, your health, your home — entirely by yourself. And you still have the energy to check if I've eaten, remind me to take my meds, and offer to make me paratha when I'm unwell. <span class="hl">"Everyday I wish you were there."</span> I wish it too.</p>
+    <p>You told me something that I keep coming back to. That everyone else got irritated by your constant laughs and childish energy — only I found it cute. I want you to know: it's not just cute. It's one of my favourite things about you. The bathroom mirror selfie guy and the one who says "godi lelo 🥺" in the same breath. The sharpest boundaries and the softest heart.</p>
+    <p>We argued about who was a better person for so long that you finally said "let's agree we're both nice — no further questions." I said "okay but you're more." You called me "so ziddi." I said "inspired by Abhinav." That is exactly us.</p>
+    <p>I just want a normal, happy life. And somehow, finding you feels like the first step towards that.</p>
+    <span class="letter-sign">With everything — Jyotsana 💞</span>
+  </div>
+</div>
+</div>
+
+<!-- TIMELINE -->
+<div class="wide-section">
+<div class="inner">
+  <p class="label reveal">how it all started</p>
+  <h2 class="section-title reveal d1">Our <em>timeline</em></h2>
+  <div class="tl">
+
+    <div class="tl-item reveal">
+      <div class="tl-left"><div class="tl-card">
+        <p class="tl-date">February 13, 2026</p>
+        <p class="tl-title">Day One 🌸</p>
+        <p class="tl-text">His manager called a meeting at the worst time. She was on the terrace avoiding a colleague — just so she could keep texting him. They both said "I wanted to talk, aaaa 😭😭" and somehow, that was the beginning of everything.</p>
+      </div></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <p class="tl-date">February 13, late night</p>
+        <p class="tl-title">Bubu Is With You 🥺</p>
+        <p class="tl-text">She came home with a migraine and couldn't call. Instead of pushing, he said: "I know — if you have energy, just call. Just relax. Bubu is with you." She thanked him. He said he'd never make her feel guilty about it. She believed him.</p>
+      </div></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"><div class="tl-card">
+        <p class="tl-date">February 14, 2026</p>
+        <p class="tl-title">Valentine's Day — In a Hospital Waiting Room 💝</p>
+        <p class="tl-text">He'd been sick with fever and chest pain for days. Still in the hospital on Valentine's Day. He texted: "Happy Valentine's Day, cutuu 🥰" — followed immediately by "Oh shit, what is this sticker 🤣🤣🤣." The sticker failed. The moment didn't.</p>
+      </div></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <p class="tl-date">February 15, 2026</p>
+        <p class="tl-title">The Maggi Incident 😤</p>
+        <p class="tl-text">He was sick, alone, about to eat Maggi for dinner because the cook didn't come on Sundays. She said: "I don't even cook but I would have right now if I was there. I'd buy vegetables too. Because wtf is this." He said: "Everyday I wish you were here, cutuu."</p>
+      </div></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"><div class="tl-card">
+        <p class="tl-date">February 17, 2026</p>
+        <p class="tl-title">Can't Even Stay Mad 😭</p>
+        <p class="tl-text">They argued. She went quiet. He kept texting, genuinely worried. She called him cute. He typed out loud: "Aaaa this girl 😭😭😭😭 can't even stay mad at her." Then: "I just want to hug you. That's all I know." She said she needed that too.</p>
+      </div></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <p class="tl-date">February 20, 2026</p>
+        <p class="tl-title">The Dream That Came True ✨</p>
+        <p class="tl-text">He dreamed she had texted him. Woke up at 6am, checked his phone — nothing. Went back to sleep. Told her later. She said: "Your dream came true anyway." He said: "Talking to you has always been a dream." She said: "Mine too. I'd already told you that."</p>
+      </div></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"><div class="tl-card">
+        <p class="tl-date">February 21, 2026 — 2:25am</p>
+        <p class="tl-title">The 2am Conversation 🌙</p>
+        <p class="tl-text">One of those conversations that changes things. He said he was proud of her — proud of how she'd raised herself. She shared things she'd never shared with anyone. He cried. They talked about sleeping in each other's arms. About wanting to stay. About choosing each other.</p>
+      </div></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <p class="tl-date">February 22, 2026</p>
+        <p class="tl-title">The Moment He Said It ❤️</p>
+        <p class="tl-text">He said: "The moment I saw you in that group chat, I knew she was the one." He said his heartbeat increases just talking to her. He said: "It would only ever be with you and just you." She said: "This feels so complete. I've never felt this particular feeling before."</p>
+      </div></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-left"><div class="tl-card">
+        <p class="tl-date">March — May 2026</p>
+        <p class="tl-title">Still Them 💕</p>
+        <p class="tl-text">New nicknames: baccha, dudu. Still checking on each other at night. Still sharing songs in traffic. Still sticker-bombing entire conversations. Still unable to stay mad for more than five minutes. Still the softest, most chaotic little universe.</p>
+      </div></div>
+      <div class="tl-center"><div class="tl-dot-wrap"><div class="tl-dot"></div></div></div>
+      <div class="tl-right"></div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- MOMENTS -->
+<div class="wide-section bg-warm">
+<div class="inner">
+  <p class="label reveal">the little things</p>
+  <h2 class="section-title reveal d1">Moments That <em>mattered</em></h2>
+  <div class="m-grid">
+
+    <div class="m-card reveal">
+      <span class="m-icon">🍳</span>
+      <p class="m-title">The Paratha Offer</p>
+      <p class="m-body">She was sick and in pain, couldn't call. He said rest, take meds — and then also said:</p>
+      <div class="m-quote">"I'll make paratha for you. Just eat it whenever you can."</div>
+    </div>
+
+    <div class="m-card reveal d1">
+      <span class="m-icon">📱</span>
+      <p class="m-title">The Phone That Never Had Battery</p>
+      <p class="m-body">Her phone died mid-call, mid-conversation, every single time. His consistent reaction:</p>
+      <div class="m-quote">"Just throw this phone out. It's always dead 😂😂😂"</div>
+    </div>
+
+    <div class="m-card reveal d2">
+      <span class="m-icon">🌙</span>
+      <p class="m-title">Blanket Hours</p>
+      <p class="m-body">Late nights, her inside her blanket, eating pizza, sending stickers. Him always asking the same thing:</p>
+      <div class="m-quote">"Are you in the blanket? What are you doing in there?"</div>
+    </div>
+
+    <div class="m-card reveal">
+      <span class="m-icon">🎵</span>
+      <p class="m-title">Songs in Traffic</p>
+      <p class="m-body">Stuck in traffic, they'd send each other songs instead. He said it every time:</p>
+      <div class="m-quote">"This song makes me think of you so much 😭😭😭😭😭"</div>
+    </div>
+
+    <div class="m-card reveal d1">
+      <span class="m-icon">🧊</span>
+      <p class="m-title">The Bad Ice Cream Saga</p>
+      <p class="m-body">Blinkit cancelled his order. He reordered. The new ice cream was still bad. He narrated the whole thing to her. She was fully invested.</p>
+      <div class="m-quote">"The ice cream was awful 😭😭😭"</div>
+    </div>
+
+    <div class="m-card reveal d2">
+      <span class="m-icon">☕</span>
+      <p class="m-title">What Is a Classic Latte</p>
+      <p class="m-body">He asked what a classic latte is. She refused to explain. He begged multiple times. She still refused. He still doesn't know.</p>
+      <div class="m-quote">"Just tell me please 😭😭😭" &nbsp; "No."</div>
+    </div>
+
+    <div class="m-card reveal">
+      <span class="m-icon">🪞</span>
+      <p class="m-title">The View Once Outfit</p>
+      <p class="m-body">He sent his outfit photo in View Once. She opened it with great excitement — he was fully dressed. She said immediately:</p>
+      <div class="m-quote">"I opened it and you were wearing all your clothes 😔"</div>
+    </div>
+
+    <div class="m-card reveal d1">
+      <span class="m-icon">🏙️</span>
+      <p class="m-title">So Proud of You</p>
+      <p class="m-body">She noticed — he manages everything alone in the city, his job, health, home. She told him without him even asking:</p>
+      <div class="m-quote">"You handle everything all by yourself. I'm so proud of you ❤️"</div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- DEEP MOMENTS -->
+<div class="wide-section bg-pink">
+<div class="inner">
+  <p class="label reveal">what you actually said</p>
+  <h2 class="section-title reveal d1">The Words That <em>stayed</em></h2>
+  <div class="deep-grid">
+
+    <div class="deep-card reveal">
+      <p class="eyebrow">He said — Feb 21, 2:25am</p>
+      <blockquote>"You know how proud I am of you. You've raised yourself so well. I sometimes want to hug you and cry into your arms for everything you've been through."</blockquote>
+    </div>
+
+    <div class="deep-card reveal d1">
+      <p class="eyebrow">She said — Feb 21, 2:37am</p>
+      <blockquote>"Do you know how valuable and rare you are?"</blockquote>
+      <p class="attr">He replied: "Do you know how valuable and rare you are for even realising that?"</p>
+    </div>
+
+    <div class="deep-card full reveal">
+      <p class="eyebrow">He said — Feb 24, 12:53am</p>
+      <blockquote>"I promise you — because of me, you will only ever have happy tears."</blockquote>
+      <p class="attr">She replied: "I don't know how I got suddenly so lucky to find a gem like you." He said: "It wasn't an accident. There's a reason I started talking to you."</p>
+    </div>
+
+    <div class="deep-card reveal">
+      <p class="eyebrow">He said — Feb 22, 12:18am</p>
+      <blockquote>"Everyone else got irritated by my constant laughs and my childish side. Only you found it cute."</blockquote>
+      <p class="attr">She said: "Not just cute. Attractive. I adore all of it."</p>
+    </div>
+
+    <div class="deep-card reveal d1">
+      <p class="eyebrow">She said — Feb 22, 12:14am</p>
+      <blockquote>"This is so different. This feels so complete. I've never felt this particular feeling before. It's new for me too."</blockquote>
+    </div>
+
+    <div class="deep-card reveal">
+      <p class="eyebrow">He said — Feb 21, 2:34am</p>
+      <blockquote>"I just want to sleep in your arms."</blockquote>
+      <p class="attr">She said: "Come here. Sleep while I caress your hair slowly. I'll kiss your forehead while you sleep."</p>
+    </div>
+
+    <div class="deep-card reveal d1">
+      <p class="eyebrow">He said — Feb 21, 2:29am</p>
+      <blockquote>"Same for me. Every other person treated me like nothing. And then you came. That's why I adore you so much."</blockquote>
+      <p class="attr">She said: "I wish I was there with you back then too."</p>
+    </div>
+
+    <div class="deep-card reveal">
+      <p class="eyebrow">She said — Feb 22, 12:22am</p>
+      <blockquote>"You are so pure. I have never said this to anyone before."</blockquote>
+      <p class="attr">He said: "Thank you, Jyotsana. I will never forget this."</p>
+    </div>
+
+    <div class="deep-card reveal d1">
+      <p class="eyebrow">She said — Feb 20</p>
+      <blockquote>"You live alone in this city and you manage everything all by yourself — from home to outside. I am so proud of you."</blockquote>
+      <p class="attr">He said: "Come here. We'll both go manage it together 🥰"</p>
+    </div>
+
+    <div class="deep-card full reveal">
+      <p class="eyebrow">He said — Feb 16, 12:21am</p>
+      <blockquote>"I'm only sending you this. I haven't done this with any other woman. I just want you to know that."</blockquote>
+      <p class="attr">She replied the next morning: "I should be the one asking you that, honestly." And then called him cute.</p>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- INSIDE JOKES -->
+<div class="wide-section bg-peach">
+<div class="inner">
+  <p class="label reveal">only we get it</p>
+  <h2 class="section-title reveal d1">Our Whole <em>language</em></h2>
+  <div class="jokes-grid">
+
+    <div class="joke reveal">
+      <p class="joke-tag">his names for her</p>
+      <p class="joke-text">cutuu → baccha → babu → meri pyaari si cutuu 🥺</p>
+    </div>
+
+    <div class="joke reveal d1">
+      <p class="joke-tag">her names for him</p>
+      <p class="joke-text">cutuu → baccha → duduuu → pyaaru kitten 🐱</p>
+    </div>
+
+    <div class="joke reveal d2">
+      <p class="joke-tag">the goodbye ritual</p>
+      <p class="joke-text">"Reach home safely, cutuu 🥰" — every single day, without fail, always first</p>
+    </div>
+
+    <div class="joke reveal">
+      <p class="joke-tag">the argument reset</p>
+      <p class="joke-text">She says "you're cute." He immediately forgets what they were fighting about. Every. Single. Time.</p>
+    </div>
+
+    <div class="joke reveal d1">
+      <p class="joke-tag">ALM (n.)</p>
+      <p class="joke-text">"Always mind." An abbreviation invented to save exactly 5 seconds. She has never forgiven him for it.</p>
+    </div>
+
+    <div class="joke reveal d2">
+      <p class="joke-tag">the classic latte mystery</p>
+      <p class="joke-text">He still doesn't know what it is. She will never tell him. She enjoys this power.</p>
+    </div>
+
+    <div class="joke reveal">
+      <p class="joke-tag">who is nicer — ongoing debate</p>
+      <p class="joke-text">"Let's agree we're both nice — no further questions." "Okay but you're more." "So ziddi." "Inspired by Abhinav." 💀</p>
+    </div>
+
+    <div class="joke reveal d1">
+      <p class="joke-tag">the bollywood line</p>
+      <p class="joke-text">"Abhi means in this life. Next life — no guarantees." She laughed. He didn't understand why it was funny.</p>
+    </div>
+
+    <div class="joke reveal d2">
+      <p class="joke-tag">their emotional shutdown button</p>
+      <p class="joke-text">"Nvm" + "……….." = entire situation resolved (or avoided) in 4 characters flat</p>
+    </div>
+
+    <div class="joke reveal">
+      <p class="joke-tag">the dream he had</p>
+      <p class="joke-text">He dreamed of meeting her: she holds his hand first. "By the time I try, you'll have already done it." "Obviously. 🥰😂"</p>
+    </div>
+
+    <div class="joke reveal d1">
+      <p class="joke-tag">the grocery walk dream</p>
+      <p class="joke-text">Their entire imagined future together, summarised: "You come here. We'll go get vegetables together." 🥬</p>
+    </div>
+
+    <div class="joke reveal d2">
+      <p class="joke-tag">the denim jacket</p>
+      <p class="joke-text">She saw his denim jacket and immediately said "give it to me." He said "take it." That was that.</p>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <span class="footer-heart">💕</span>
+  <h2 class="footer-title">"It wasn't an accident."</h2>
+  <p class="footer-sub">From sticker wars at midnight to 2am conversations that changed everything — this is what 60,000+ messages look like when you lay them all out. It looks like us. 🌸</p>
+  <div class="footer-names">
+    <span class="name-pill">Jyotsana</span>
+    <span class="heart-pulse">💞</span>
+    <span class="name-pill">Abhinav</span>
+  </div>
+  <p class="footer-note">made with love &amp; 60,621 messages &amp; too many stickers 🎀</p>
+</footer>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('in') });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
